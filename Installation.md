@@ -1,6 +1,6 @@
 # Installation
-__If you need help beyond this tutorial please join our support server and the support team will be happy to help you__ [https://discord.gg/etJNHCQ](https://discord.gg/etJNHCQ)
-> **Self Hosting Tutorial**: https://taaku18.github.io/modmail/local-hosting/
+__If you need help beyond this tutorial please watch this tutorial by__ [Teach With Tim](https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg)
+> **Tech With Tim - Discord.py Rewrite Tutorial**: https://www.youtube.com/watch?v=xdg39s4HSJQ&list=PLzMcBGfZo4-kdivglL5Dt-gY7bmdNQUJu
 
  ## What you'll need:
  - An internet connection and browser.
@@ -9,7 +9,7 @@ __If you need help beyond this tutorial please join our support server and the s
 
 ## 1. Heroku Account
 
-In this guide, we will be using Heroku to deploy our Modmail bot. Make an account on their [website](https://heroku.com) to get started.
+In this guide, we will be using Heroku to deploy our BUDDY AI bot. Make an account on their [website](https://heroku.com) to get started.
 
 ## 2. Discord Bot Account
 
@@ -25,7 +25,7 @@ A new screen should pop up. Navigate to the `Bot` section and click on `Add Bot`
 
 ## 2.2. Obtain a token
 
-After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. It's recommended you switch off the `Public Bot` option. That way,  no one except yourself will be able to add this bot to their server. Lastly, copy the token and paste this in your notepad.
+After this, a dashboard for your bot will open. Give your bot a nice profile picture if you want to. If you need your bot to be added to a server only by you, switch off the `Public Bot` option. Lastly, copy the token and paste this in your notepad.
 
 **Make sure to keep this token private, since anyone who has it can control (or "hack") your bot and potentially cause malicious damage. If you feel that your token has been leaked, click on `Regenerate` to invalidate the old one and create a new bot token.**
 
@@ -43,7 +43,7 @@ The last thing you need to do in Discord's developer portal is to obtain an invi
 
 ![Discord Invite Link](https://i.imgur.com/eK8gQbf.png)
 
-Before you press "copy", scroll down and select the following permissions:
+Before you press "copy", scroll down and select the permissions required. We will be setting this bot as an Administrator:
 
 ![Permissions](https://i.imgur.com/KT6thXx.png)
 
