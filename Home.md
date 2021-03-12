@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Abhijith14/discord-bot/master/readme_assets/BUDDY%20AI.gif" alt="logo" width="400">
+
 # BUDDY AI Wiki
 
 Welcome to the wiki page for BUDDY AI. This wiki contains information about the project and is updated regularly. 
