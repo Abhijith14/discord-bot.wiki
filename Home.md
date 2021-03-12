@@ -5,11 +5,13 @@
 
 Welcome to the wiki page for BUDDY AI. This wiki contains information about the project and is updated regularly. 
 
-- Get started with the [installation guide](https://github.com/kyb3r/modmail/wiki/Installation).
+- Get started with the [installation guide](https://github.com/Abhijith14/discord-bot/wiki/Installation).
 
-- Take a look at some [frequently asked questions](https://github.com/kyb3r/modmail/wiki/FAQ).
+- Browse the [configurable options](https://github.com/Abhijith14/discord-bot/wiki/Config).
 
-- Browse the [configurable options](https://github.com/kyb3r/modmail/wiki/Config).
+- See the [Credits Page](https://github.com/Abhijith14/discord-bot/wiki/Credits).
+
+
 
 
 ## Supporting Us
