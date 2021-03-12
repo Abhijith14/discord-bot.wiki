@@ -1,5 +1,5 @@
 # Installation
-__If you need help beyond this tutorial please watch this tutorial by__ [Teach With Tim](https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg)
+__If you need help beyond this tutorial please watch this tutorial by__ [Tech With Tim](https://www.youtube.com/channel/UC4JX40jDee_tINbkjycV4Sg)
 > **Tech With Tim - Discord.py Rewrite Tutorial**: https://www.youtube.com/watch?v=xdg39s4HSJQ&list=PLzMcBGfZo4-kdivglL5Dt-gY7bmdNQUJu
 
  ## What you'll need:
