@@ -46,5 +46,6 @@ Before you press "copy", scroll down and select the permissions required. We wil
 `Copy` the link and paste it in your address bar. A new screen will open: choose your server and select all options. Click on `Authorize` and your bot should be offline in your server.
 
 ![Discord Invite](https://raw.githubusercontent.com/Abhijith14/discord-bot/master/readme_assets/BOTINVITE.gif)
+
 ---
 **[To continue the setup, head over to the second page of this guide.](https://github.com/Abhijith14/discord-bot/wiki/Installation-(cont.))**
