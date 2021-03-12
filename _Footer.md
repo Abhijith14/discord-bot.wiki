@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/Abhijith14/discord-bot/master/readme_assets/msg.png" alt="footer" width=500>
